@@ -39,3 +39,4 @@
 - 개발이 완료 되었으면 `{Class}-Done` 을 선택 후 Close 처리  
 ![image](https://user-images.githubusercontent.com/58318174/80938216-4288b600-8e13-11ea-859b-6f1f3b7d75cd.png)
 ![image](https://user-images.githubusercontent.com/58318174/80938304-8bd90580-8e13-11ea-9380-2821507f8d9c.png)
+- commit 메시지에서 Close 를 활용하여 닫히게 해도 OK
