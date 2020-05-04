@@ -31,7 +31,7 @@
     Footer
 ```
 ```
-    [FE] feat : index page 구현
+    [FE] Feat : index page 구현
     
     - 자유롭게 작성
     ex) index.java : returnIndex()
