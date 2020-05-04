@@ -5,12 +5,11 @@
 | 타입 | 설명 |
 |--|--|
 |Feat|새로운 기능 추가
-|Fix|버그 수정
-|Docs|문서 수정
+|Fix|버그, 에러 수정
 |Refactor|코드 리팩토링
 |Style|코드 포맷팅 (코드 변경이 없는 경우)
-|Test|테스트 코드 작성
-|Chore|소스 코드를 건들지 않는 작업(빌드 업무 수정)
+|Modify|수정
+|Chore|빌드 스크립트 수정 등의 기타 작업
 
 ### [**Header] [ClassName] Subject**
 
