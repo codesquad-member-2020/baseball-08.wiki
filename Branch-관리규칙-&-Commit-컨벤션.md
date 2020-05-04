@@ -50,3 +50,5 @@
 
 # 배포
 - develop 브랜치에 deploy 브랜치를 만들어서 배포를 진행한다.
+
+https://docs.google.com/viewer?url=https://drive.google.com/file/d/1RSX5PammtCHkRcA12Pcha5qFeoA_QC2I/view
