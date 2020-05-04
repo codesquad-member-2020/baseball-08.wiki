@@ -34,7 +34,7 @@
     [FE] feat : index page 구현
     
     - 자유롭게 작성
-    - index.java : returnIndex()
+    ex) index.java : returnIndex()
         - return 값으로 /resource/index.html 전달
     
     associated with #1
