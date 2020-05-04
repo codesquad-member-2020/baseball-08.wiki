@@ -45,18 +45,15 @@
     - index.java : returnIndex()
         - return 값으로 /resource/index.html 전달
     
-    associate with #1
+    associated with #1
 ```
 # 브랜치 관리규칙
 
-1. master 브랜치는 완성된 기능만 있어야 한다.
-2. dev 브랜치는 완성된 기능만 추가해야 한다.
-3. 작업은 develop 브랜치에서 브랜치를 생성하여 진행한다.
-    - FORM : feature/class/myfeature
-    - 예시) feature/be/login, feature/fe/logout, feature/iOS/logout
-4. feature 브랜치로 push 하면서 작업을 진행한다. 
-    - feature 브랜치에서 기능 구현이 마무리되면 develop 브랜치에 PR을 보낸다.
-    - dev PR merge는 팀장에게 요청하고 팀장이 merge 한다.
+- `master`: Code Freeze 때 릴리즈되는 브랜치
+- `dev`: 각 클래스 별 기능 완료 시 PR보내는 브랜치, default 브랜치로 설정
+- `feature/{class}/{contents}`: 기능 단위로 브랜치 클래스 분류해서 설정
+    - 기능 단위 브랜치는 `dev`로 머지 후에 삭제한다.
+- `master`, `dev` 는 배포를 위해서 동작하는 상태의 산출물이 있어야합니다.
 
 # issue 컨벤션
 - issue 생성 시 만들어진 템플릿을 이용한다.
