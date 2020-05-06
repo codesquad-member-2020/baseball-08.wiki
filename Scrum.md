@@ -15,9 +15,11 @@
 - 어제 한 일
     
 - 오늘 할 일
+    promise, future 코드 분석,
+    네트워크 연동하기(combine),
     
 - 컨디션
-    
+    보통
 ### Zello
 - 어제 한 일
     - 개발 환경 구축 (React + TypeScript + React-Route)
