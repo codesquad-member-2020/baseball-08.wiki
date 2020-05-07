@@ -59,3 +59,65 @@
 - 컨디션
     - 늦게잤습니다
 </details>
+
+<details markdown="1">
+<summary>20.05.07 일일 스크럼</summary>
+
+### GangWoon
+- 어제 한 일
+    - 프로미스, 퓨처 구현 완료
+    - 콤바인 중간정도 완성
+- 오늘 할 일
+    - 네트워크 모델 구조 이해하고 말씀드리기
+    - 네트워크 연동 맞치고 pr보내기
+    - 콤바인 완성하기 
+    - 주기적으로 요청하는 부분 찾아보기
+- 컨디션
+    - 좋습니다!! 불 꽃 코 딩 oN
+    
+### Zello
+- 어제 한 일
+    - React Router 적용.
+        - Team Select 화면과 In Game 화면은 겹치지 않도록.
+        - In Game 화면에서 ScoreBoard/PlayerList 는 Dim 처리 되도록.
+    - Routing 을 고려하여 각 페이지마다 큰 틀에 대한 css 적용.
+    - Alex, Henry 와 바뀐 요구사항 (실시간 PvP 매치) 에 대해 의논.
+
+- 오늘 할 일
+    - 게임 Play 에 대한 API Call Sequence 의논 (Important!).
+    - Postman 의 JSON 형식을 토대로 ScoreBoard 및 PlayerList 화면 개발.
+
+- 컨디션
+    - Good.
+
+
+### Alex 
+- 어제 한 일
+    - 팀, 선수 데이터 입력
+    - DB 테이블 수정
+    - Mock Api 설계 및 배포
+
+- 오늘 할 일
+    - RDS, EC2 생성 및 연동(AWS 인프라 구축)
+    - 호눅스 상담
+    - DAO 만들기, JDBC template 공부
+
+- 컨디션
+    - Not Bad
+
+### Henry
+- 어제 한 일
+    - 팀, 선수 데이터 입력
+    - DB 테이블 수정
+    - Mock Api 배포 및 문서작성
+    - 지난 프로젝트 리뷰
+    
+- 오늘 할 일
+    - AWS RDS 인프라 구축
+    - 호눅스 상담
+    - DAO, Jdbc Template
+
+- 컨디션
+    - 그냥 저냥
+    
+</details>
