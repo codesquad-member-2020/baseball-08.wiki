@@ -1,5 +1,5 @@
 * React
 * React Route
-* Type Script
-* Canvas
-* Animation
+* TypeScript
+* @Styled Components (CSS in TS)
+* CSS Animation
