@@ -121,3 +121,67 @@
     - 그냥 저냥
     
 </details>
+
+
+<details markdown="1">
+<summary>20.05.08 일일 스크럼</summary>
+
+### GangWoon
+- 어제 한 일
+
+- 오늘 할 일
+
+- 컨디션
+- 
+    
+### Zello
+- 어제 한 일
+    - 팀 선택, 점수, 선수 화면 개발 완료 (개발된 화면에 Mock Data 적용하여 확인)
+    - 게임 화면 개발중.
+    - 각 컴포넌트의 props 가 'any' 타입이었는데 인터페이스를 만들어서 적용.
+    - Sequence 다이어그램 작성.
+
+- 오늘 할 일
+    - 환경 파일 작성하여 개발 환경에서는 Mock API,
+      빌드 산출물에서는 Service API 가 적용되도록 수정
+    - 게임 화면 개발 완료 (Mock Data 적용하여 확인).
+    - 모든 화면에 Mock API 를 적용하여 UI 테스트.
+
+- 다음주 할 일
+    - OAuth 적용
+    - Sequence 다이어그램에 작성되어있는 시나리오와 같이 동작하도록
+      각 View 의 event 개발.
+
+- 컨디션
+    - 좋습니다!
+
+
+### Alex 
+- 어제 한 일
+    - AWS 인프라 설정
+    - DB 관련 프레임워크 공부
+    - 우아한 형제들 온라인 세미나 수강
+- 오늘 할 일
+    - 인프라 설정 마무리(한글 입력 안되는 부분 파라미터 수정중)
+    - JDBC template , SQL query 공부
+    - DAO 구현
+
+- 컨디션
+    - 보통
+
+### Henry
+- 어제 한 일
+    - AWS 인프라 구축
+    - VPC 설정
+    - EC2 - RDS 연결
+    - 우아한 CRUD 세미나 수강
+    - JdbdTemplate 활용 CRUD 연습
+    
+- 오늘 할 일
+    - DAO, DTO 작성
+
+- 컨디션
+    - 보통
+
+    
+</details>
